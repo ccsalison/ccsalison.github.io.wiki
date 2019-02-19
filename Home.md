@@ -1,4 +1,4 @@
-Welcome to the ccsalison.github.io wiki!* 
+Welcome to the ccsalison.github.io wiki!
 
 Please visit the deployed website:
 [https://ccsalison.netlify.com](https://ccsalison.netlify.com)
