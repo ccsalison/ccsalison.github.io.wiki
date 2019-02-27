@@ -18,8 +18,8 @@ Please visit the alternative deployed website:
 ### Milestone details
 * Installed React for the purpose of scaling.
 
-# Projects
-* [Log of League](https://github.com/ccsalison/lol)
+
+
 
 # Others
 ### References
