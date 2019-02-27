@@ -1,0 +1,1 @@
+* [Log of League](https://github.com/ccsalison/lol)
